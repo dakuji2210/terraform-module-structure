@@ -1,9 +1,11 @@
+############################ REGION ####################
+
 variable "region" {
   description = "The AWS region to create the VPC in."
   type        = string
   default     = "us-east-1"
 }
-
+############################ ENVIRONMENT#################
 variable "env" {
   description = "Environment of the application."
   type        = string
