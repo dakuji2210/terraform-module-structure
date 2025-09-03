@@ -1,0 +1,5 @@
+rm -rf .terraform*
+terraform init -backend-config="bucket=test-604723771358-terraform-backend" -backend-config="key=network-test/terraform.tfstate"
+terraform validate
+terraform plan -var-file="dev.tfvars"
+terraform apply -var-file="dev.tfvars"
